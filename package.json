@@ -1,6 +1,6 @@
 {
   "name": "@sharpapi/sharpapi-node-product-review-sentiment",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "SharpAPI.com Node.js SDK for analyzing product review sentiment",
   "main": "src/index.js",
   "scripts": {
