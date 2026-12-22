@@ -1,4 +1,5 @@
-const { SharpApiCoreService, SharpApiJobTypeEnum } = require('@sharpapi/sharpapi-node-core');
+const { SharpApiCoreService } = require('@sharpapi/sharpapi-node-core');
+const { name, version } = require('../package.json');
 
 /**
  * Service for analyzing product review sentiment using SharpAPI.com
@@ -10,7 +11,7 @@ class SharpApiProductReviewSentimentService extends SharpApiCoreService {
    * @param {string} [apiBaseUrl='https://sharpapi.com/api/v1'] - API base URL
    */
   constructor(apiKey, apiBaseUrl = 'https://sharpapi.com/api/v1') {
-    super(apiKey, apiBaseUrl, '@sharpapi/sharpapi-node-product-review-sentiment/1.0.1');
+    super(apiKey, apiBaseUrl, `${name}/${version}`);
   }
 
   /**
@@ -22,7 +23,7 @@ class SharpApiProductReviewSentimentService extends SharpApiCoreService {
    */
   async productReviewSentiment(review) {
     const data = { content: review };
-    const response = await this.makeRequest('POST', SharpApiJobTypeEnum.ECOMMERCE_REVIEW_SENTIMENT.url, data);
+    const response = await this.makeRequest('POST', '/ecommerce/review_sentiment', data);
     return this.parseStatusUrl(response);
   }
 }
