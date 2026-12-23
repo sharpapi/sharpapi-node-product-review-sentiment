@@ -9,6 +9,8 @@
 
 **SharpAPI Product Review Sentiment** analyzes customer reviews to determine sentiment (positive, negative, neutral). Helps businesses understand customer satisfaction and identify issues quickly.
 
+Learn more about the [Product Review Sentiment Checker API](https://sharpapi.com/en/catalog/ai/e-commerce/product-review-sentiment-checker) on SharpAPI.com.
+
 ---
 
 ## 📋 Table of Contents
@@ -147,6 +149,12 @@ For detailed API specifications, refer to:
 - [@sharpapi/sharpapi-node-travel-review-sentiment](https://www.npmjs.com/package/@sharpapi/sharpapi-node-travel-review-sentiment)
 - [@sharpapi/sharpapi-node-product-categories](https://www.npmjs.com/package/@sharpapi/sharpapi-node-product-categories)
 - [@sharpapi/sharpapi-node-detect-spam](https://www.npmjs.com/package/@sharpapi/sharpapi-node-detect-spam)
+
+Related APIs on SharpAPI.com:
+
+- [Product Categorization API](https://sharpapi.com/en/catalog/ai/e-commerce/product-categorization)
+- [Product Description Generator API](https://sharpapi.com/en/catalog/ai/e-commerce/product-description-generator)
+- [Spam Detector API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/spam-detector)
 
 ---
 
